@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EngChat</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to EngChat</h1>
+        <nav>
+            <ul>
+                <li><a href="grammar.html">Grammar</a></li>
+                <li><a href="conversation.html">Conversation</a></li>
+                <li><a href="vocabulary.html">Vocabulary</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="module-selection">
+            <h2>Select a Module</h2>
+            <p>Please choose a module to get started:</p>
+            <button onclick="loadModule('grammar')">Grammar</button>
+            <button onclick="loadModule('conversation')">Conversation</button>
+            <button onclick="loadModule('vocabulary')">Vocabulary</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 EngChat. All rights reserved.</p>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

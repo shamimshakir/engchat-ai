@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  engchat:
+    build: .
+    container_name: engchat-app
+    ports:
+      - "4000:4000"
+    environment:
+      - NODE_ENV=development
+      - PORT=4000
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+    restart: unless-stopped
+    volumes:
+      - ./:/app
+      - /app/node_modules
